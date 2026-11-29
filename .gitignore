@@ -1,0 +1,42 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+**/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Local configuration (SDK paths, etc.)
+local.properties
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+captures/
+
+# NDK / CMake
+.externalNativeBuild/
+.cxx/
+
+# Kotlin
+.kotlin/
+
+# Keystore / signing files
+*.jks
+*.keystore
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+~$*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
